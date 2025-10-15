@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 8</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<a id="enlace" href="">Enlace vacío</a><br><br>
+
+<button id="google">Google</button>
+<button id="youtube">YouTube</button>
+<button id="wikipedia">Wikipedia</button>
+<script>
+$(document).ready(function() {
+    $("#google").click(function() {
+        $("#enlace").attr("href", "https://www.google.com").text("Ir a Google");
+    });
+    $("#youtube").click(function() {
+        $("#enlace").attr("href", "https://www.youtube.com").text("Ir a YouTube");
+    });
+    $("#wikipedia").click(function() {
+        $("#enlace").attr("href", "https://www.wikipedia.org").text("Ir a Wikipedia");
+    });
+});
+</script>
+</body>
+</html>

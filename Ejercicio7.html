@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 7</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<table id="tabla1" border="1">
+    <tr><td>A</td><td>B</td><td>C</td></tr>
+    <tr><td>D</td><td>E</td><td>F</td></tr>
+    <tr><td>G</td><td>H</td><td>I</td></tr>
+</table>
+<br>
+<table id="tabla2" border="1">
+    <tr><td>1</td><td>2</td><td>3</td></tr>
+    <tr><td>4</td><td>5</td><td>6</td></tr>
+    <tr><td>7</td><td>8</td><td>9</td></tr>
+</table>
+<br>
+<button id="cambiar">Cambiar texto</button>
+<script>
+$(document).ready(function() {
+    $("#cambiar").click(function() {
+        $("#tabla1 td").text("-");
+    });
+});
+</script>
+</body>
+</html>

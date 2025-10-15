@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 6</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<div class="noticia">
+    <h3>Título 1</h3>
+    <p class="descripcion">Descripción de la noticia 1</p>
+</div>
+<div class="noticia">
+    <h3>Título 2</h3>
+    <p class="descripcion">Descripción de la noticia 2</p>
+</div>
+<div class="noticia">
+    <h3>Título 3</h3>
+    <p class="descripcion">Descripción de la noticia 3</p>
+</div>
+<button id="btn1">Aumentar tamaño</button>
+<button id="btn2">Reducir tamaño</button>
+<button id="btn3">Tamaño normal</button>
+<script>
+$(document).ready(function() {
+    $("#btn1").click(function() {
+        $(".descripcion").css("font-size", "20px");
+    });
+    $("#btn2").click(function() {
+        $(".descripcion").css("font-size", "10px");
+    });
+    $("#btn3").click(function() {
+        $(".descripcion").css("font-size", "14px");
+    });
+});
+</script>
+
+</body>
+</html>

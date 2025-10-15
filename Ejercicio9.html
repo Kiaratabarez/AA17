@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 9</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .theadEstilo { background-color: lightblue; }
+        .tbodyEstilo { background-color: lightyellow; }
+    </style>
+</head>
+<body>
+<table border="1">
+    <thead>
+        <tr><th>Encabezado 1</th><th>Encabezado 2</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Fila 1</td><td>Fila 2</td></tr>
+        <tr><td>Fila 3</td><td>Fila 4</td></tr>
+    </tbody>
+</table>
+<br>
+<button id="agregar">Agregar estilos</button>
+<button id="quitar">Quitar estilos</button>
+<script>
+$(document).ready(function() {
+    $("#agregar").click(function() {
+        $("thead").addClass("theadEstilo");
+        $("tbody").addClass("tbodyEstilo");
+    });
+    $("#quitar").click(function() {
+        $("thead").removeClass("theadEstilo");
+        $("tbody").removeClass("tbodyEstilo");
+    });
+});
+</script>
+</body>
+</html>

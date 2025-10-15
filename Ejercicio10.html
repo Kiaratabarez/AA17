@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 10</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<button id="mostrarHead">Mostrar HEAD</button>
+<button id="mostrarBody">Mostrar BODY</button>
+<script>
+$(document).ready(function() {
+    $("#mostrarHead").click(function() {
+        alert($("head").html());
+    });
+    $("#mostrarBody").click(function() {
+        alert($("body").html());
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 14</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<div id="area" style="width:200px; height:200px; border:1px solid black;"></div>
+<p id="coordenadas">Mueve el mouse dentro del cuadrado.</p>
+<script>
+$(document).ready(function() {
+    $("#area").mousemove(function(event) {
+        $("#coordenadas").text("Coordenadas: X=" + event.pageX + " Y=" + event.pageY);
+    });
+    $("#area").mouseout(function() {
+        $("#coordenadas").text("El mouse está fuera del área.");
+    });
+});
+</script>
+</body>
+</html>
